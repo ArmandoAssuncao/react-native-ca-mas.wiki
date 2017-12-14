@@ -6,26 +6,33 @@ import { MAS, MASUser } from 'react-native-ca-mas';
 
 ```
 
-#### MAS.debug()
+#### MAS.debug(): void
 ```javascript
 MAS.debug()
 ```
 
-#### MAS.getState()
+#### MAS.getState(): Promise
 ```javascript
 MAS.getState()
 .then((t) => console.log('state:', t))
 .catch((e) => console.log('state error:', e))
 ```
 
-#### MAS.isAuthenticationListenerRegistered()
+#### MAS.isAuthenticationListenerRegistered(): Promise
 ```javascript
 MAS.isAuthenticationListenerRegistered()
 .then(res => console.log(res))
 .catch(error => console.log(error))
 ```
 
-#### MAS.invoke(path: string, [options: object])
+#### MAS.invoke(path: string[, options: object]): Promise
+```javascript
+MAS.invoke(path: string, {
+  method: string, // default: 'GET'
+  headers: object, // default: null
+  body: object, // default: null
+})
+```
 ```javascript
 MAS.invoke('/foo', {
   method: 'POST',
@@ -40,21 +47,21 @@ MAS.invoke('/foo', {
 .catch(error => console.log(error))
 ```
 
-#### MASUser.getCurrentUser()
+#### MASUser.getCurrentUser(): Promise
 ```javascript
 MASUser.getCurrentUser()
 .then(res => console.log(res))
 .catch(error => console.log(error))
 ```
 
-#### MASUser.getAuthCredentialsType()
+#### MASUser.getAuthCredentialsType(): Promise
 ```javascript
 MASUser.getAuthCredentialsType()
 .then(res => console.log(res))
 .catch(error => console.log(error))
 ```
 
-#### MASUser.login(username: string, password: string)
+#### MASUser.login(username: string, password: string): Promise
 ```javascript
 MASUser.login('mark', 'dadada')
 .then(res => console.log(res))
