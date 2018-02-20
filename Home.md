@@ -2,7 +2,7 @@
 
 #### Import modules
 ```javascript
-import { MAS, MASUser } from 'react-native-ca-mas';
+import { MAS, MASdevice, MASUser } from 'react-native-ca-mas';
 
 ```
 
@@ -47,11 +47,30 @@ MAS.invoke('/foo', {
 .catch(error => console.log(error))
 ```
 
-#### MASUser.getCurrentUser(): Promise
+#### MASDevice.deregister(): Promise\<void\>
 ```javascript
-MASUser.getCurrentUser()
+MASUser.deregister()
 .then(res => console.log(res))
 .catch(error => console.log(error))
+```
+
+#### MASDevice.getIdentifier(): Promise\<string\>
+```javascript
+MASUser.getIdentifier()
+.then(res => console.log(res))
+.catch(error => console.log(error))
+```
+
+#### MASDevice.isRegistered(): Promise\<boolean\>
+```javascript
+MASUser.isRegistered()
+.then(res => console.log(res))
+.catch(error => console.log(error))
+```
+
+#### MASDevice.resetLocally(): void
+```javascript
+MASUser.resetLocally()
 ```
 
 #### MASUser.getAuthCredentialsType(): Promise
