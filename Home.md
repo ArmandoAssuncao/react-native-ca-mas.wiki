@@ -73,6 +73,13 @@ MASUser.isRegistered()
 MASUser.resetLocally()
 ```
 
+#### MASUser.getCurrentUser(): Promise
+```js
+MASUser.getCurrentUser()
+.then(res => console.log(res))
+.catch(error => console.log(error))
+```
+
 #### MASUser.getAuthCredentialsType(): Promise
 ```js
 MASUser.getAuthCredentialsType()
