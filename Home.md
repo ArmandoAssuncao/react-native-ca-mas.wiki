@@ -1,39 +1,39 @@
 ## Usage
 
 #### Import modules
-```javascript
+```js
 import { MAS, MASdevice, MASUser } from 'react-native-ca-mas';
 
 ```
 
 #### MAS.debug(): void
-```javascript
+```js
 MAS.debug()
 ```
 
 #### MAS.getState(): Promise
-```javascript
+```js
 MAS.getState()
 .then((t) => console.log('state:', t))
 .catch((e) => console.log('state error:', e))
 ```
 
 #### MAS.isAuthenticationListenerRegistered(): Promise
-```javascript
+```js
 MAS.isAuthenticationListenerRegistered()
 .then(res => console.log(res))
 .catch(error => console.log(error))
 ```
 
 #### MAS.invoke(path: string[, options: object]): Promise
-```javascript
+```js
 MAS.invoke(path: string, {
   method: string, // default: 'GET'
   headers: object, // default: null
   body: object, // default: null
 })
 ```
-```javascript
+```js
 MAS.invoke('/foo', {
   method: 'POST',
   headers: {
@@ -48,40 +48,40 @@ MAS.invoke('/foo', {
 ```
 
 #### MASDevice.deregister(): Promise\<void\>
-```javascript
+```js
 MASUser.deregister()
 .then(res => console.log(res))
 .catch(error => console.log(error))
 ```
 
 #### MASDevice.getIdentifier(): Promise\<string\>
-```javascript
+```js
 MASUser.getIdentifier()
 .then(res => console.log(res))
 .catch(error => console.log(error))
 ```
 
 #### MASDevice.isRegistered(): Promise\<boolean\>
-```javascript
+```js
 MASUser.isRegistered()
 .then(res => console.log(res))
 .catch(error => console.log(error))
 ```
 
 #### MASDevice.resetLocally(): void
-```javascript
+```js
 MASUser.resetLocally()
 ```
 
 #### MASUser.getAuthCredentialsType(): Promise
-```javascript
+```js
 MASUser.getAuthCredentialsType()
 .then(res => console.log(res))
 .catch(error => console.log(error))
 ```
 
 #### MASUser.login(username: string, password: string): Promise
-```javascript
+```js
 MASUser.login('mark', 'dadada')
 .then(res => console.log(res))
 .catch(error => console.log(error))
